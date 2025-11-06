@@ -1,0 +1,55 @@
+.sibling-shuffle {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  .siblings-container {
+    margin-top: 20px;
+  }
+  
+  .siblings-table {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #f9f9f9;
+  }
+  
+  .siblings-table th,
+  .siblings-table td {
+    padding: 15px;
+    border: 1px solid #ccc;
+  }
+  
+  .siblings-table th {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .siblings-table td {
+    text-align: center;
+  }
+  
+  .siblings-table tr:hover {
+    background-color: #f1f1f1;
+  }

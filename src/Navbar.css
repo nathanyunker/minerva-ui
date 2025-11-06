@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #E6F0FA; /* Very light blue */
+  border-bottom: 1px solid #B3C7E0; /* Slightly darker blue for subtle border */
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #1A3C5A; /* Dark navy blue for contrast */
+  color: #fff; /* White text for readability */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-button:hover {
+  background-color: #0F2336; /* Darker navy for hover effect */
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-icon-container {
+  position: relative;
+  display: inline-block;
+}
+
+.user-icon {
+  display: flex;
+  align-items: center;
+}
+
+.user-email-tooltip {
+  visibility: hidden;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  white-space: nowrap;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.user-icon-container:hover .user-email-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+.logout-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #d32f2f; /* Red for logout */
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #b71c1c; /* Darker red on hover */
+}
+
+/* Optional: Adjust SVG fill to match text color */
+.user-icon svg path {
+  fill: #1A3C5A;
+}

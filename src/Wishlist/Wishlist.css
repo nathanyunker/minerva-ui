@@ -1,0 +1,129 @@
+.wishlist {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.wishlist-header {
+  margin-bottom: 20px;
+}
+
+.wishlist-prefix {
+  font-size: 18px;
+  color: #1A3C5A;
+  display: block;
+}
+
+.wishlist-title {
+  font-family: 'Georgia', serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #1A3C5A;
+  margin: 10px 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.participants-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.participant-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #1A3C5A;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.participant-button:hover {
+  background-color: #0F2336;
+}
+
+p {
+  color: #1A3C5A;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.add-option {
+  margin-top: 20px;
+}
+
+.add-option .wishlist-prefix {
+  margin-bottom: 20px;
+}
+
+.add-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #1A3C5A;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #0F2336;
+}
+
+.login-section {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-section h2 {
+  font-size: 20px;
+  color: #1A3C5A;
+  margin-bottom: 15px;
+}
+
+.google-login-button {
+  display: flex;
+  justify-content: center;
+}
+
+.no-exchanges {
+  margin-top: 20px;
+}
+
+.no-exchanges p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.exchange-code-input {
+  display: block;
+  width: 200px;
+  margin: 0 auto 15px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #1A3C5A;
+  border-radius: 5px;
+}
+
+.join-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #1A3C5A;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.join-button:hover {
+  background-color: #0F2336;
+}
