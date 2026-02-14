@@ -4,7 +4,8 @@ import { AuthContext } from '../AuthContext';
 import RemoveWishlistItemModal from './RemoveWishlistItemModal';
 import WishlistItemTile from './WishlistItemTile';
 import './WishlistItems.css';
-import getUrl from '../config/api'
+import API_CONFIG from '../config/api';
+const { getUrl } = API_CONFIG;
 
 function WishlistItems() {
   const [wishlistItems, setWishlistItems] = useState([]);

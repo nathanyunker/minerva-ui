@@ -5,8 +5,10 @@ import { jwtDecode } from 'jwt-decode';
 import { AuthContext } from '../AuthContext';
 import AddWishlistItemModal from './AddWishlistItemModal';
 import './Wishlist.css';
-import getUrl from '../config/api'
+import API_CONFIG from '../config/api';
 import AUTH_CONFIG from '../config/auth';
+
+const { getUrl } = API_CONFIG;
 
 function Wishlist() {
   const [participants, setParticipants] = useState([]);
@@ -30,6 +32,7 @@ function Wishlist() {
       try {
         const exchangeId = user.exchanges[0];
         const response = await fetch(`${getUrl('wishlistExchange')}/${exchangeId}`);
+        
         const data = await response.json();
         setParticipants(data.participants);
       } catch (error) {

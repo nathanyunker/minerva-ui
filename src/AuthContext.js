@@ -1,6 +1,7 @@
 import React, { createContext, useState, useEffect } from 'react';
 import axios from 'axios';
-import getUrl from './config/api';
+import API_CONFIG from './config/api';
+const { getUrl } = API_CONFIG;
 
 export const AuthContext = createContext();
 
@@ -17,7 +18,6 @@ export const AuthProvider = ({ children }) => {
   }, []);
 
   const login = async (userData) => {
-    console.log('-----------------user data----------------', userData);
     const response = await axios.post(
       getUrl('user'),
       { ...userData }

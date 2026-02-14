@@ -2,7 +2,8 @@ import React, { useState, useContext  } from 'react';
 import { toast } from 'react-toastify';
 import { AuthContext } from '../AuthContext';
 import './AddWishlistItemModal.css';
-import getUrl from '../config/api'
+import API_CONFIG from '../config/api';
+const { getUrl } = API_CONFIG;
 
 function AddWishlistItemModal({ isOpen, onClose }) {
 	const [item, setItem] = useState('');
